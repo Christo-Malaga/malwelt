@@ -1,0 +1,18 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #2b2622;
+    overflow: hidden;
+}
+
+#app {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#game-container canvas {
+    display: block;
+}

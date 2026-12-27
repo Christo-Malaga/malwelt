@@ -1,0 +1,3941 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "moritz-figur",
+      "artist": "Moritz",
+      "name": "Drachendelphin",
+      "kind": "figur",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.62,
+        "facesLeft": true
+      },
+      "file": "zeichnungen/moritz-figur.png",
+      "size": {
+        "w": 510,
+        "h": 389
+      },
+      "palette": [
+        "#fdf6eb",
+        "#ebb7ac",
+        "#eedbd1",
+        "#b0c8d0",
+        "#d6776d",
+        "#53809d"
+      ],
+      "collision": {
+        "x": 0.016,
+        "y": 0.0,
+        "w": 0.971,
+        "h": 0.979
+      },
+      "source": "Moritz/figur.png",
+      "elements": [
+        "feuer",
+        "luft",
+        "wasser"
+      ],
+      "description": "Ein Delfindrache, der Feuer spucken kann. Er kann fliegen, laufen und schwimmen."
+    },
+    {
+      "id": "davi-figur",
+      "artist": "Davi",
+      "name": "Drache",
+      "kind": "figur",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.82,
+        "facesLeft": true
+      },
+      "file": "zeichnungen/davi-figur.png",
+      "size": {
+        "w": 347,
+        "h": 642
+      },
+      "palette": [
+        "#fdf5e5",
+        "#e1bba7",
+        "#eaccba",
+        "#f4e0ce",
+        "#e0a78a",
+        "#c6876f"
+      ],
+      "collision": {
+        "x": 0.023,
+        "y": 0.0,
+        "w": 0.977,
+        "h": 1.0
+      },
+      "source": "Davi/figur.png",
+      "elements": [
+        "feuer",
+        "luft"
+      ],
+      "description": "Davi, der Drache: kann fliegen, laufen und natürlich Feuer speien. Mit seinem Babydrachen hat er eine richtig coole Drachenkanone.",
+      "eng": {
+        "k": 17,
+        "rand": 7,
+        "rotWeg": false,
+        "sat": 33,
+        "bruecke": 40,
+        "roh": true,
+        "randZu": "u"
+      }
+    },
+    {
+      "id": "anna-figur",
+      "artist": "Anna",
+      "name": "Fliegender Delfin",
+      "kind": "figur",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.75
+      },
+      "file": "zeichnungen/anna-figur.png",
+      "size": {
+        "w": 543,
+        "h": 493
+      },
+      "palette": [
+        "#6acfb5",
+        "#7fe0c9",
+        "#a4e8d4",
+        "#4dc1a6",
+        "#d5f1e2",
+        "#2e453c"
+      ],
+      "collision": {
+        "x": 0.015,
+        "y": 0.016,
+        "w": 0.985,
+        "h": 0.968
+      },
+      "source": "Anna/figur.png",
+      "elements": [
+        "wasser",
+        "luft"
+      ],
+      "description": "Annas fliegender Delfin: flattert mit zwei Flügeln, atmet den Blas aus dem Rückenloch, schießt mit dem Wasserstrahl auf Gegner und heilt seine Kumpanen."
+    },
+    {
+      "id": "baum-referenz",
+      "file": "zeichnungen/baum-referenz.png",
+      "artist": "Referenz",
+      "name": "Herbstbaum",
+      "description": "Echte Wasserfarben-Zeichnung aus dem Startpaket, freigestellt mit referenz/bild_aus_foto.py",
+      "kind": "deko",
+      "size": {
+        "w": 0,
+        "h": 1100
+      },
+      "anchor": "unten",
+      "rig": {
+        "level": 1
+      }
+    },
+    {
+      "id": "anna-blas",
+      "artist": "Anna",
+      "name": "Blas (Atem)",
+      "kind": "effekt",
+      "anchor": "unten",
+      "file": "zeichnungen/anna-blas.png",
+      "size": {
+        "w": 133,
+        "h": 181
+      },
+      "palette": [
+        "#e2f8ec",
+        "#dcf5ec",
+        "#d7efeb",
+        "#e9f8ed",
+        "#cfe8e6",
+        "#c3dddd"
+      ],
+      "collision": {
+        "x": 0.053,
+        "y": 0.039,
+        "w": 0.887,
+        "h": 0.923
+      },
+      "source": "Anna/blas.png",
+      "owner": "anna-figur",
+      "description": "Der Atem des Delfins, schießt aus dem Rückenloch."
+    },
+    {
+      "id": "anna-einhoernchen",
+      "artist": "Anna",
+      "name": "Pferdinand",
+      "kind": "gefaehrte",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.62,
+        "facesLeft": true
+      },
+      "file": "zeichnungen/anna-einhoernchen.png",
+      "size": {
+        "w": 351,
+        "h": 328
+      },
+      "palette": [
+        "#c4927c",
+        "#d8aa97",
+        "#f4b6b9",
+        "#af7862",
+        "#fde8dd",
+        "#955843"
+      ],
+      "collision": {
+        "x": 0.023,
+        "y": 0.0,
+        "w": 0.954,
+        "h": 1.0
+      },
+      "source": "Anna/einhoernchen.png",
+      "owner": "anna-figur",
+      "elements": [
+        "magie"
+      ],
+      "description": "Das Einhörnchen Pferdinand, Gefährte des Delfins: schießt einen Regenbogenstrahl und schützt sich mit einer Regenbogen-Luftblase."
+    },
+    {
+      "id": "anna-fluegel",
+      "artist": "Anna",
+      "name": "Flügel",
+      "kind": "effekt",
+      "anchor": "unten",
+      "file": "zeichnungen/anna-fluegel.png",
+      "size": {
+        "w": 163,
+        "h": 256
+      },
+      "palette": [
+        "#dc7291",
+        "#d55d7a",
+        "#e489a8",
+        "#eba8bf",
+        "#f5cfd3",
+        "#c7435d"
+      ],
+      "collision": {
+        "x": 0.049,
+        "y": 0.031,
+        "w": 0.902,
+        "h": 0.938
+      },
+      "source": "Anna/fluegel.png",
+      "owner": "anna-figur",
+      "description": "Zwei Flügel, links und rechts am Delfin (vorne und hinten gespiegelt): damit fliegt er flatternd."
+    },
+    {
+      "id": "anna-regenbogenstrahl",
+      "artist": "Anna",
+      "name": "Regenbogenstrahl",
+      "kind": "effekt",
+      "anchor": "unten",
+      "file": "zeichnungen/anna-regenbogenstrahl.png",
+      "size": {
+        "w": 183,
+        "h": 158
+      },
+      "palette": [
+        "#f0e8bc",
+        "#f7c082",
+        "#fedb19",
+        "#b8d4e1",
+        "#fea31b",
+        "#b995c3"
+      ],
+      "collision": {
+        "x": 0.0,
+        "y": 0.051,
+        "w": 0.956,
+        "h": 0.899
+      },
+      "source": "Anna/regenbogenstrahl.png",
+      "owner": "anna-einhoernchen",
+      "description": "Pferdinands Regenbogenstrahl und Regenbogen-Luftblase."
+    },
+    {
+      "id": "anna-wasserstrahl",
+      "artist": "Anna",
+      "name": "Wasserstrahl",
+      "kind": "effekt",
+      "anchor": "unten",
+      "file": "zeichnungen/anna-wasserstrahl.png",
+      "size": {
+        "w": 363,
+        "h": 231
+      },
+      "palette": [
+        "#92c3da",
+        "#4ca7d6",
+        "#71a2bc",
+        "#1c85b7",
+        "#cedfe1",
+        "#0a0f12"
+      ],
+      "collision": {
+        "x": 0.022,
+        "y": 0.035,
+        "w": 0.956,
+        "h": 0.931
+      },
+      "source": "Anna/wasserstrahl.png",
+      "owner": "anna-figur",
+      "description": "Damit schießt der Delfin auf Gegner und heilt seine Kumpanen."
+    },
+    {
+      "id": "davi-babydrache",
+      "artist": "Davi",
+      "name": "Babydrache (Gefährte und Experte)",
+      "kind": "gefaehrte",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/davi-babydrache.png",
+      "size": {
+        "w": 151,
+        "h": 389
+      },
+      "palette": [
+        "#fef6db",
+        "#fed6a9",
+        "#fdc695",
+        "#fee6c0",
+        "#feb57d",
+        "#dea481"
+      ],
+      "collision": {
+        "x": 0.053,
+        "y": 0.021,
+        "w": 0.894,
+        "h": 0.979
+      },
+      "source": "Davi/babydrache.png",
+      "owner": "davi-figur",
+      "elements": [
+        "feuer",
+        "luft"
+      ],
+      "description": "Viel kleiner als der Drache, kann aber das Gleiche: fliegen, laufen, Feuer speien. Begleitet die Hauptfigur."
+    },
+    {
+      "id": "moritz-jeep",
+      "artist": "Moritz",
+      "name": "Jeep mit Raketenwerfer und Spoiler",
+      "kind": "gefaehrte",
+      "anchor": "unten",
+      "rig": {
+        "level": 1,
+        "facesLeft": true
+      },
+      "file": "zeichnungen/moritz-jeep.png",
+      "size": {
+        "w": 332,
+        "h": 282
+      },
+      "palette": [
+        "#fcf5e8",
+        "#eee4d5",
+        "#e2d4c2",
+        "#ccb5a0",
+        "#b3957e",
+        "#986b56"
+      ],
+      "collision": {
+        "x": 0.021,
+        "y": 0.057,
+        "w": 0.943,
+        "h": 0.943
+      },
+      "source": "Moritz/jeep.png",
+      "owner": "moritz-figur",
+      "description": "Das Gefährt des Drachendelphins: ein Jeep mit Raketenwerfer und natürlich einem Spoiler.",
+      "eng": {
+        "k": 9,
+        "rand": 7,
+        "rotWeg": false,
+        "sat": 33,
+        "bruecke": 30,
+        "roh": true,
+        "randZu": "u"
+      }
+    },
+    {
+      "id": "moritz-feuer",
+      "artist": "Moritz",
+      "name": "Feuer des Drachendelphins",
+      "kind": "effekt",
+      "owner": "moritz-figur",
+      "anchor": "mitte",
+      "description": "Das Feuer, das der Drachendelphin spuckt (aus seiner Zeichnung herausgelöst).",
+      "file": "zeichnungen/moritz-feuer.png",
+      "size": {
+        "w": 88,
+        "h": 69
+      },
+      "palette": [
+        "#c87a0e",
+        "#bd5507",
+        "#f8f5df",
+        "#eadaa1",
+        "#e0b076",
+        "#d38d41"
+      ],
+      "collision": {
+        "x": 0.091,
+        "y": 0.116,
+        "w": 0.909,
+        "h": 0.768
+      },
+      "source": "Moritz/feuer.png"
+    },
+    {
+      "id": "davi-feuer",
+      "artist": "Davi",
+      "name": "Feuer des Drachen",
+      "kind": "effekt",
+      "owner": "davi-figur",
+      "anchor": "mitte",
+      "description": "Das Feuer, das Davis Drache speit (aus seiner Zeichnung herausgelöst).",
+      "file": "zeichnungen/davi-feuer.png",
+      "size": {
+        "w": 208,
+        "h": 62
+      },
+      "palette": [
+        "#fcf7eb",
+        "#fcdcc0",
+        "#fbe9d7",
+        "#fccca6",
+        "#fcba8b",
+        "#fca76b"
+      ],
+      "collision": {
+        "x": 0.019,
+        "y": 0.129,
+        "w": 0.981,
+        "h": 0.871
+      },
+      "source": "Davi/feuer.png"
+    },
+    {
+      "id": "gegner-gepardlomat",
+      "artist": "Kinder",
+      "name": "Gepardlomat",
+      "kind": "gegner",
+      "bereich": "gegner",
+      "description": "Gepard-Automat: rennt blitzschnell (Sprinter).",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-gepardlomat.png",
+      "size": {
+        "w": 221,
+        "h": 197
+      },
+      "palette": [
+        "#fdf5dc",
+        "#fad29e",
+        "#fbe3bf",
+        "#f0b48a",
+        "#e7c5b2",
+        "#c48c77"
+      ],
+      "collision": {
+        "x": 0.036,
+        "y": 0.041,
+        "w": 0.928,
+        "h": 0.959
+      },
+      "source": "Gegner/gepardlomat.png"
+    },
+    {
+      "id": "gegner-mrbombastic",
+      "artist": "Kinder",
+      "name": "Mr. Bombastic",
+      "kind": "gegner",
+      "bereich": "gegner",
+      "description": "Die schnellste Bombe von Mexiko: rennt mit brennender Zündschnur.",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-mrbombastic.png",
+      "size": {
+        "w": 234,
+        "h": 266
+      },
+      "palette": [
+        "#e2d8d2",
+        "#f8eee1",
+        "#cdc4bc",
+        "#aca397",
+        "#8c8271",
+        "#fac31d"
+      ],
+      "collision": {
+        "x": 0.034,
+        "y": 0.0,
+        "w": 0.932,
+        "h": 0.97
+      },
+      "source": "Gegner/mrbombastic.png"
+    },
+    {
+      "id": "gegner-skunky",
+      "artist": "Kinder",
+      "name": "Skunky das Stinktier",
+      "kind": "gegner",
+      "bereich": "gegner",
+      "description": "Ist flink und stinkt zum Himmel.",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-skunky.png",
+      "size": {
+        "w": 309,
+        "h": 237
+      },
+      "palette": [
+        "#fcf6e8",
+        "#f1ead9",
+        "#e1dacc",
+        "#cfc7b9",
+        "#b9b2a3",
+        "#9b9283"
+      ],
+      "collision": {
+        "x": 0.0,
+        "y": 0.093,
+        "w": 0.971,
+        "h": 0.873
+      },
+      "source": "Gegner/skunky.png",
+      "eng": {
+        "k": 13,
+        "rand": 7,
+        "rotWeg": true,
+        "bruecke": 30,
+        "kontrast": 0.05,
+        "minTeil": 0.05
+      }
+    },
+    {
+      "id": "gegner-skunkywolke",
+      "artist": "Kinder",
+      "name": "Stinkwolke von Skunky",
+      "kind": "effekt",
+      "bereich": "gegner",
+      "description": "Grüne Stinkwolke, die Skunky ausstößt.",
+      "anchor": "mitte",
+      "owner": "gegner-skunky",
+      "file": "zeichnungen/gegner-skunkywolke.png",
+      "size": {
+        "w": 148,
+        "h": 178
+      },
+      "palette": [
+        "#fef8eb",
+        "#eeedbb",
+        "#f7f3d2",
+        "#e3e5a1",
+        "#d6db88",
+        "#bac06d"
+      ],
+      "collision": {
+        "x": 0.054,
+        "y": 0.045,
+        "w": 0.946,
+        "h": 0.955
+      },
+      "source": "Gegner/skunkywolke.png"
+    },
+    {
+      "id": "gegner-felixfels",
+      "artist": "Kinder",
+      "name": "Felix der Fels",
+      "kind": "gegner",
+      "bereich": "gegner",
+      "description": "Rollt, ist schwer, spektakulär.",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-felixfels.png",
+      "size": {
+        "w": 336,
+        "h": 335
+      },
+      "palette": [
+        "#fcf6eb",
+        "#f3ece0",
+        "#e7e2d7",
+        "#dbd6cb",
+        "#c7c2b7",
+        "#a8a499"
+      ],
+      "collision": {
+        "x": 0.086,
+        "y": 0.024,
+        "w": 0.869,
+        "h": 0.955
+      },
+      "source": "Gegner/felixfels.png",
+      "eng": {
+        "k": 13,
+        "rand": 7,
+        "rotWeg": true,
+        "bruecke": 30,
+        "kontrast": 0.05
+      }
+    },
+    {
+      "id": "gegner-kaktus",
+      "artist": "Kinder",
+      "name": "Der Kacke werfende Kaktus",
+      "kind": "gegner",
+      "bereich": "gegner",
+      "description": "Ist groß, piekst sehr und wirft mit stinkender, klebriger Kacke.",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-kaktus.png",
+      "size": {
+        "w": 332,
+        "h": 448
+      },
+      "palette": [
+        "#fcf5e3",
+        "#eee7c4",
+        "#e5dd97",
+        "#c6bda7",
+        "#a19679",
+        "#e6c812"
+      ],
+      "collision": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.976,
+        "h": 0.982
+      },
+      "source": "Gegner/kaktus.png"
+    },
+    {
+      "id": "gegner-kaktuskacke",
+      "artist": "Kinder",
+      "name": "Fliegende Kacke",
+      "kind": "effekt",
+      "bereich": "gegner",
+      "description": "Die stinkende, klebrige Kacke, die der Kaktus wirft (mit Stinklinien).",
+      "anchor": "mitte",
+      "owner": "gegner-kaktus",
+      "file": "zeichnungen/gegner-kaktuskacke.png",
+      "size": {
+        "w": 183,
+        "h": 168
+      },
+      "palette": [
+        "#d4caba",
+        "#ded2c2",
+        "#c7aa96",
+        "#af8670",
+        "#9c6049",
+        "#fdf7eb"
+      ],
+      "collision": {
+        "x": 0.0,
+        "y": 0.44,
+        "w": 0.678,
+        "h": 0.458
+      },
+      "source": "Gegner/kaktuskacke.png",
+      "eng": {
+        "k": 9,
+        "rand": 7,
+        "rotWeg": false,
+        "minTeil": 1.0
+      }
+    },
+    {
+      "id": "gegner-kaktushaufen",
+      "artist": "Kinder",
+      "name": "Kackhaufen",
+      "kind": "effekt",
+      "bereich": "gegner",
+      "description": "Klebriger Kackhaufen am Boden.",
+      "anchor": "mitte",
+      "owner": "gegner-kaktus",
+      "file": "zeichnungen/gegner-kaktushaufen.png",
+      "size": {
+        "w": 105,
+        "h": 120
+      },
+      "palette": [
+        "#fef5e9",
+        "#d09885",
+        "#be7e6a",
+        "#efd0c1",
+        "#dfb3a1",
+        "#a9614c"
+      ],
+      "collision": {
+        "x": 0.057,
+        "y": 0.417,
+        "w": 0.829,
+        "h": 0.583
+      },
+      "source": "Gegner/kaktushaufen.png",
+      "eng": {
+        "k": 13,
+        "rand": 7,
+        "rotWeg": false,
+        "minTeil": 0.5
+      }
+    },
+    {
+      "id": "gegner-schlanga",
+      "artist": "Kinder",
+      "name": "Schlanga",
+      "kind": "endgegner",
+      "bereich": "gegner",
+      "description": "Endgegner 1: Schlanga, die giftige, schlängelnde Schlange aus der Schweiz (S-Form, Vorderansicht).",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-schlanga.png",
+      "size": {
+        "w": 443,
+        "h": 554
+      },
+      "palette": [
+        "#faf4e5",
+        "#f2ebd4",
+        "#ede6ad",
+        "#d9cec5",
+        "#c8baa1",
+        "#f67469"
+      ],
+      "collision": {
+        "x": 0.018,
+        "y": 0.014,
+        "w": 0.966,
+        "h": 0.971
+      },
+      "source": "Gegner/schlanga.png"
+    },
+    {
+      "id": "gegner-schlangaseite",
+      "artist": "Kinder",
+      "name": "Schlanga (lang)",
+      "kind": "endgegner",
+      "bereich": "gegner",
+      "description": "Schlanga lang ausgestreckt von der Seite: ideal zum Schlängeln (Rope).",
+      "anchor": "unten",
+      "owner": "gegner-schlanga",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-schlangaseite.png",
+      "size": {
+        "w": 444,
+        "h": 190
+      },
+      "palette": [
+        "#f9f3e6",
+        "#ece5d0",
+        "#d9d1b7",
+        "#cbc695",
+        "#b2a788",
+        "#c27766"
+      ],
+      "collision": {
+        "x": 0.016,
+        "y": 0.047,
+        "w": 0.984,
+        "h": 0.953
+      },
+      "source": "Gegner/schlangaseite.png",
+      "eng": {
+        "k": 9,
+        "rand": 7,
+        "rotWeg": false,
+        "bruecke": 30,
+        "kontrast": 0.05
+      }
+    },
+    {
+      "id": "gegner-leuchtwig",
+      "artist": "Kinder",
+      "name": "Leuchtwig",
+      "kind": "endgegner",
+      "bereich": "gegner",
+      "description": "Endgegner 2: Leuchtwig, der lodernde Feuerlöwe. Brennt lichterloh, beißt feste zu (Vorderansicht).",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-leuchtwig.png",
+      "size": {
+        "w": 463,
+        "h": 513
+      },
+      "palette": [
+        "#fce79f",
+        "#f7f2e3",
+        "#fcde82",
+        "#fbecbf",
+        "#cfd5d2",
+        "#c3a18d"
+      ],
+      "collision": {
+        "x": 0.0,
+        "y": 0.016,
+        "w": 0.983,
+        "h": 0.969
+      },
+      "source": "Gegner/leuchtwig.png"
+    },
+    {
+      "id": "gegner-leuchtwigseite",
+      "artist": "Kinder",
+      "name": "Leuchtwig (Sprung)",
+      "kind": "endgegner",
+      "bereich": "gegner",
+      "description": "Leuchtwig von der Seite, geduckt zum Sprung.",
+      "anchor": "unten",
+      "owner": "gegner-leuchtwig",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-leuchtwigseite.png",
+      "size": {
+        "w": 404,
+        "h": 366
+      },
+      "palette": [
+        "#fcebb3",
+        "#fce597",
+        "#f8f0d4",
+        "#fbdb72",
+        "#c9b99b",
+        "#a08675"
+      ],
+      "collision": {
+        "x": 0.0,
+        "y": 0.022,
+        "w": 0.98,
+        "h": 0.956
+      },
+      "source": "Gegner/leuchtwigseite.png"
+    },
+    {
+      "id": "gegner-killer1000",
+      "artist": "Kinder",
+      "name": "Killer 1000",
+      "kind": "endgegner",
+      "bereich": "gegner",
+      "description": "Endgegner 3: Krasser Mech-Roboter aus der Zukunft. Fliegt, schießt mit Minigun und kämpft mit Schwert (Vorderansicht).",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-killer1000.png",
+      "size": {
+        "w": 456,
+        "h": 620
+      },
+      "palette": [
+        "#ede6db",
+        "#faf3e8",
+        "#e0d8cc",
+        "#cdc3b6",
+        "#b6a699",
+        "#99897c"
+      ],
+      "collision": {
+        "x": 0.048,
+        "y": 0.106,
+        "w": 0.895,
+        "h": 0.881
+      },
+      "source": "Gegner/killer1000.png",
+      "eng": {
+        "k": 13,
+        "rand": 7,
+        "rotWeg": false,
+        "bruecke": 30,
+        "kontrast": 0.05,
+        "minTeil": 0.003
+      }
+    },
+    {
+      "id": "gegner-killer1000seite",
+      "artist": "Kinder",
+      "name": "Killer 1000 (fliegend)",
+      "kind": "endgegner",
+      "bereich": "gegner",
+      "description": "Killer 1000 von der Seite im Flug, auf Ketten, ohne Flammen.",
+      "anchor": "unten",
+      "owner": "gegner-killer1000",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-killer1000seite.png",
+      "size": {
+        "w": 482,
+        "h": 295
+      },
+      "palette": [
+        "#fbf6ea",
+        "#f6ebd6",
+        "#dad4c8",
+        "#f7ddae",
+        "#beb7ad",
+        "#a6908c"
+      ],
+      "collision": {
+        "x": 0.268,
+        "y": 0.02,
+        "w": 0.732,
+        "h": 0.98
+      },
+      "source": "Gegner/killer1000seite.png",
+      "eng": {
+        "k": 13,
+        "rand": 7,
+        "rotWeg": false,
+        "bruecke": 30,
+        "kontrast": 0.05,
+        "minTeil": 0.003
+      }
+    },
+    {
+      "id": "gegner-killer1000flammen",
+      "artist": "Kinder",
+      "name": "Düsenflammen von Killer 1000",
+      "kind": "effekt",
+      "bereich": "gegner",
+      "description": "Die gelb-roten Flammen aus der Seitenansicht (Düse hinten, unten, Mündungsfeuer).",
+      "anchor": "mitte",
+      "owner": "gegner-killer1000",
+      "file": "zeichnungen/gegner-killer1000flammen.png",
+      "size": {
+        "w": 520,
+        "h": 275
+      },
+      "palette": [
+        "#fef6e8",
+        "#f7dea0",
+        "#f4c412",
+        "#fcd65e",
+        "#db9290",
+        "#ce5d44"
+      ],
+      "collision": {
+        "x": 0.0,
+        "y": 0.029,
+        "w": 1.0,
+        "h": 0.971
+      },
+      "source": "Gegner/killer1000flammen.png"
+    },
+    {
+      "id": "setting-kinder-gebirgehintergrund",
+      "artist": "Kinder",
+      "name": "gebirgehintergrund",
+      "kind": "hintergrund",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-gebirgehintergrund.png",
+      "size": {
+        "w": 1024,
+        "h": 477
+      },
+      "palette": [
+        "#fefefe",
+        "#f9f8f7",
+        "#eeeeee",
+        "#d6cab1",
+        "#e0e0df",
+        "#aec1cf"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-gebirgehintergrund.png"
+    },
+    {
+      "id": "setting-kinder-glitzerwasser",
+      "artist": "Kinder",
+      "name": "glitzerwasser",
+      "kind": "textur",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-glitzerwasser.png",
+      "size": {
+        "w": 508,
+        "h": 289
+      },
+      "palette": [
+        "#fefefd",
+        "#d7d19c",
+        "#9dc1d6",
+        "#6b9ad4",
+        "#d77b85",
+        "#316fcc"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-glitzerwasser.png"
+    },
+    {
+      "id": "setting-kinder-inselhintergrund",
+      "artist": "Kinder",
+      "name": "inselhintergrund",
+      "kind": "hintergrund",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-inselhintergrund.png",
+      "size": {
+        "w": 986,
+        "h": 586
+      },
+      "palette": [
+        "#faf9f8",
+        "#c6c72c",
+        "#92a9c8",
+        "#cbc5a2",
+        "#3973c4",
+        "#a35512"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-inselhintergrund.png"
+    },
+    {
+      "id": "setting-kinder-kissenhintergrund",
+      "artist": "Kinder",
+      "name": "kissenhintergrund",
+      "kind": "hintergrund",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-kissenhintergrund.png",
+      "size": {
+        "w": 738,
+        "h": 521
+      },
+      "palette": [
+        "#fefefe",
+        "#f9f4f6",
+        "#d1a8be",
+        "#cb91ac",
+        "#c36b92",
+        "#8c5517"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-kissenhintergrund.png"
+    },
+    {
+      "id": "setting-kinder-meerhintergrund",
+      "artist": "Kinder",
+      "name": "meerhintergrund",
+      "kind": "hintergrund",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-meerhintergrund.png",
+      "size": {
+        "w": 858,
+        "h": 502
+      },
+      "palette": [
+        "#fdfdfd",
+        "#d7c5a4",
+        "#d7b970",
+        "#8ca9cc",
+        "#4f83c6",
+        "#d7674c"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-meerhintergrund.png"
+    },
+    {
+      "id": "setting-kinder-meerwasser",
+      "artist": "Kinder",
+      "name": "meerwasser",
+      "kind": "textur",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-meerwasser.png",
+      "size": {
+        "w": 201,
+        "h": 457
+      },
+      "palette": [
+        "#fbfcfd",
+        "#6998d1",
+        "#86acd4",
+        "#a7c3d4",
+        "#4985d0",
+        "#1c6bcb"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-meerwasser.png"
+    },
+    {
+      "id": "setting-kinder-sonnenhimmel",
+      "artist": "Kinder",
+      "name": "sonnenhimmel",
+      "kind": "hintergrund",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-sonnenhimmel.png",
+      "size": {
+        "w": 495,
+        "h": 224
+      },
+      "palette": [
+        "#d7c8ab",
+        "#fdfcfa",
+        "#d7be93",
+        "#d76d52",
+        "#d79670",
+        "#d74629"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-sonnenhimmel.png"
+    },
+    {
+      "id": "setting-kinder-waldhintergrund",
+      "artist": "Kinder",
+      "name": "waldhintergrund",
+      "kind": "hintergrund",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-waldhintergrund.png",
+      "size": {
+        "w": 977,
+        "h": 555
+      },
+      "palette": [
+        "#fbfcfb",
+        "#c8c79c",
+        "#c39e7c",
+        "#aac176",
+        "#84b54a",
+        "#b3cfd5"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-waldhintergrund.png"
+    },
+    {
+      "id": "setting-kinder-wuestehintergrund",
+      "artist": "Kinder",
+      "name": "wuestehintergrund",
+      "kind": "hintergrund",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-wuestehintergrund.png",
+      "size": {
+        "w": 1024,
+        "h": 568
+      },
+      "palette": [
+        "#fcfbf9",
+        "#c7b99c",
+        "#d3c8a7",
+        "#c4ac7f",
+        "#d1bd8c",
+        "#caac4c"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-wuestehintergrund.png"
+    },
+    {
+      "id": "setting-kinder-berg",
+      "artist": "Kinder",
+      "name": "berg",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-berg.png",
+      "size": {
+        "w": 340,
+        "h": 442
+      },
+      "palette": [
+        "#fef8ec",
+        "#fcf6ea",
+        "#f8f2e7",
+        "#f3ede1",
+        "#ebe5da",
+        "#e0dacd"
+      ],
+      "collision": {
+        "x": 0.021,
+        "y": 0.018,
+        "w": 0.956,
+        "h": 0.982
+      },
+      "source": "Setting/Kinder-berg.png"
+    },
+    {
+      "id": "setting-kinder-busch1",
+      "artist": "Kinder",
+      "name": "busch1",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-busch1.png",
+      "size": {
+        "w": 149,
+        "h": 135
+      },
+      "palette": [
+        "#b5bb6e",
+        "#a6b25b",
+        "#c2c182",
+        "#94a843",
+        "#849b1e",
+        "#f8f2e0"
+      ],
+      "collision": {
+        "x": 0.054,
+        "y": 0.052,
+        "w": 0.893,
+        "h": 0.889
+      },
+      "source": "Setting/Kinder-busch1.png"
+    },
+    {
+      "id": "setting-kinder-busch2",
+      "artist": "Kinder",
+      "name": "busch2",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-busch2.png",
+      "size": {
+        "w": 140,
+        "h": 148
+      },
+      "palette": [
+        "#c2b976",
+        "#bbb460",
+        "#aaa946",
+        "#cbc08d",
+        "#929922",
+        "#fbf4e5"
+      ],
+      "collision": {
+        "x": 0.057,
+        "y": 0.054,
+        "w": 0.886,
+        "h": 0.892
+      },
+      "source": "Setting/Kinder-busch2.png"
+    },
+    {
+      "id": "setting-kinder-busch3",
+      "artist": "Kinder",
+      "name": "busch3",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-busch3.png",
+      "size": {
+        "w": 165,
+        "h": 133
+      },
+      "palette": [
+        "#fcf7e9",
+        "#b3be74",
+        "#bbc385",
+        "#a5b264",
+        "#c7cb98",
+        "#8fa14a"
+      ],
+      "collision": {
+        "x": 0.048,
+        "y": 0.06,
+        "w": 0.903,
+        "h": 0.88
+      },
+      "source": "Setting/Kinder-busch3.png"
+    },
+    {
+      "id": "setting-kinder-gebirge",
+      "artist": "Kinder",
+      "name": "gebirge",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-gebirge.png",
+      "size": {
+        "w": 768,
+        "h": 331
+      },
+      "palette": [
+        "#fef8ec",
+        "#f7f1e6",
+        "#efeadf",
+        "#e5e1d6",
+        "#d8d5cb",
+        "#b5bfbf"
+      ],
+      "collision": {
+        "x": 0.008,
+        "y": 0.018,
+        "w": 0.984,
+        "h": 0.964
+      },
+      "source": "Setting/Kinder-gebirge.png"
+    },
+    {
+      "id": "setting-kinder-insel",
+      "artist": "Kinder",
+      "name": "insel",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-insel.png",
+      "size": {
+        "w": 454,
+        "h": 245
+      },
+      "palette": [
+        "#d7c825",
+        "#d7c941",
+        "#d7c906",
+        "#d6ce5f",
+        "#d2ce8e",
+        "#fbf6e7"
+      ],
+      "collision": {
+        "x": 0.015,
+        "y": 0.033,
+        "w": 0.967,
+        "h": 0.935
+      },
+      "source": "Setting/Kinder-insel.png"
+    },
+    {
+      "id": "setting-kinder-inselwasser",
+      "artist": "Kinder",
+      "name": "inselwasser",
+      "kind": "textur",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-inselwasser.png",
+      "size": {
+        "w": 274,
+        "h": 402
+      },
+      "palette": [
+        "#fdfdfc",
+        "#3b75c5",
+        "#668fc7",
+        "#aab8c9",
+        "#105bc0",
+        "#d7c232"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-inselwasser.png"
+    },
+    {
+      "id": "setting-kinder-inselwasser2",
+      "artist": "Kinder",
+      "name": "inselwasser2",
+      "kind": "textur",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-inselwasser2.png",
+      "size": {
+        "w": 310,
+        "h": 505
+      },
+      "palette": [
+        "#fcfdfd",
+        "#9bb0ce",
+        "#5282c6",
+        "#93c147",
+        "#74b215",
+        "#c1cd94"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-inselwasser2.png"
+    },
+    {
+      "id": "setting-kinder-kissen1",
+      "artist": "Kinder",
+      "name": "kissen1",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-kissen1.png",
+      "size": {
+        "w": 250,
+        "h": 114
+      },
+      "palette": [
+        "#fef8ec",
+        "#fcf1e7",
+        "#d3a8ab",
+        "#cd9ca1",
+        "#f5e7df",
+        "#c48b92"
+      ],
+      "collision": {
+        "x": 0.032,
+        "y": 0.07,
+        "w": 0.936,
+        "h": 0.86
+      },
+      "source": "Setting/Kinder-kissen1.png"
+    },
+    {
+      "id": "setting-kinder-kissen2",
+      "artist": "Kinder",
+      "name": "kissen2",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-kissen2.png",
+      "size": {
+        "w": 289,
+        "h": 185
+      },
+      "palette": [
+        "#fef7ec",
+        "#f8ece4",
+        "#cb9aa5",
+        "#d0a6b2",
+        "#c7869c",
+        "#bf6c8a"
+      ],
+      "collision": {
+        "x": 0.028,
+        "y": 0.043,
+        "w": 0.945,
+        "h": 0.914
+      },
+      "source": "Setting/Kinder-kissen2.png"
+    },
+    {
+      "id": "setting-kinder-meerwasser2",
+      "artist": "Kinder",
+      "name": "meerwasser2",
+      "kind": "textur",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-meerwasser2.png",
+      "size": {
+        "w": 210,
+        "h": 395
+      },
+      "palette": [
+        "#fdfefd",
+        "#88a8cf",
+        "#6b94cb",
+        "#a7bdd4",
+        "#4279c3",
+        "#d7d6a6"
+      ],
+      "collision": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "source": "Setting/Kinder-meerwasser2.png"
+    },
+    {
+      "id": "setting-kinder-palme",
+      "artist": "Kinder",
+      "name": "palme",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-palme.png",
+      "size": {
+        "w": 315,
+        "h": 323
+      },
+      "palette": [
+        "#95bd3c",
+        "#72ad0e",
+        "#ae3605",
+        "#bdc77d",
+        "#c15e34",
+        "#fbf7e6"
+      ],
+      "collision": {
+        "x": 0.022,
+        "y": 0.025,
+        "w": 0.952,
+        "h": 0.95
+      },
+      "source": "Setting/Kinder-palme.png"
+    },
+    {
+      "id": "setting-kinder-tanne1",
+      "artist": "Kinder",
+      "name": "tanne1",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-tanne1.png",
+      "size": {
+        "w": 179,
+        "h": 400
+      },
+      "palette": [
+        "#89c96d",
+        "#bd907f",
+        "#70c44e",
+        "#a4cf90",
+        "#a4654e",
+        "#4db729"
+      ],
+      "collision": {
+        "x": 0.145,
+        "y": 0.065,
+        "w": 0.709,
+        "h": 0.915
+      },
+      "source": "Setting/Kinder-tanne1.png"
+    },
+    {
+      "id": "setting-kinder-tanne2",
+      "artist": "Kinder",
+      "name": "tanne2",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-tanne2.png",
+      "size": {
+        "w": 273,
+        "h": 527
+      },
+      "palette": [
+        "#adbf9e",
+        "#c8a687",
+        "#bf9774",
+        "#c5bf9f",
+        "#9db281",
+        "#a48b58"
+      ],
+      "collision": {
+        "x": 0.121,
+        "y": 0.061,
+        "w": 0.758,
+        "h": 0.926
+      },
+      "source": "Setting/Kinder-tanne2.png"
+    },
+    {
+      "id": "setting-kinder-tanne3",
+      "artist": "Kinder",
+      "name": "tanne3",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-tanne3.png",
+      "size": {
+        "w": 235,
+        "h": 452
+      },
+      "palette": [
+        "#ccd29f",
+        "#bad28b",
+        "#a8cd73",
+        "#c8a085",
+        "#b97f60",
+        "#94c458"
+      ],
+      "collision": {
+        "x": 0.115,
+        "y": 0.06,
+        "w": 0.77,
+        "h": 0.923
+      },
+      "source": "Setting/Kinder-tanne3.png"
+    },
+    {
+      "id": "setting-kinder-tanne4",
+      "artist": "Kinder",
+      "name": "tanne4",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-tanne4.png",
+      "size": {
+        "w": 227,
+        "h": 398
+      },
+      "palette": [
+        "#b5bb93",
+        "#c3c59f",
+        "#c9a593",
+        "#bf8e79",
+        "#9faa7e",
+        "#9b7452"
+      ],
+      "collision": {
+        "x": 0.119,
+        "y": 0.065,
+        "w": 0.762,
+        "h": 0.917
+      },
+      "source": "Setting/Kinder-tanne4.png"
+    },
+    {
+      "id": "setting-kinder-tanne5",
+      "artist": "Kinder",
+      "name": "tanne5",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-tanne5.png",
+      "size": {
+        "w": 134,
+        "h": 299
+      },
+      "palette": [
+        "#8fc54c",
+        "#a6ca6a",
+        "#c38a71",
+        "#c1ce93",
+        "#6cbc1e",
+        "#a55d34"
+      ],
+      "collision": {
+        "x": 0.164,
+        "y": 0.07,
+        "w": 0.679,
+        "h": 0.903
+      },
+      "source": "Setting/Kinder-tanne5.png"
+    },
+    {
+      "id": "setting-kinder-welle1",
+      "artist": "Kinder",
+      "name": "welle1",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-welle1.png",
+      "size": {
+        "w": 294,
+        "h": 229
+      },
+      "palette": [
+        "#326ebb",
+        "#5483be",
+        "#779ac1",
+        "#0c58b5",
+        "#9fb5c4",
+        "#faf6eb"
+      ],
+      "collision": {
+        "x": 0.027,
+        "y": 0.035,
+        "w": 0.946,
+        "h": 0.93
+      },
+      "source": "Setting/Kinder-welle1.png"
+    },
+    {
+      "id": "setting-kinder-welle2",
+      "artist": "Kinder",
+      "name": "welle2",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-welle2.png",
+      "size": {
+        "w": 320,
+        "h": 224
+      },
+      "palette": [
+        "#fcf7eb",
+        "#a7b4c1",
+        "#f1ede5",
+        "#8da3bd",
+        "#688cba",
+        "#306ab5"
+      ],
+      "collision": {
+        "x": 0.025,
+        "y": 0.036,
+        "w": 0.95,
+        "h": 0.929
+      },
+      "source": "Setting/Kinder-welle2.png"
+    },
+    {
+      "id": "setting-kinder-wiese",
+      "artist": "Kinder",
+      "name": "wiese",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "unten",
+      "file": "zeichnungen/setting-kinder-wiese.png",
+      "size": {
+        "w": 320,
+        "h": 126
+      },
+      "palette": [
+        "#bac37b",
+        "#a5bb6f",
+        "#aebe5c",
+        "#c9ca93",
+        "#93ad4c",
+        "#fbf6e5"
+      ],
+      "collision": {
+        "x": 0.025,
+        "y": 0.063,
+        "w": 0.95,
+        "h": 0.881
+      },
+      "source": "Setting/Kinder-wiese.png"
+    },
+    {
+      "id": "helfer-steven",
+      "artist": "Kinder",
+      "name": "steven",
+      "kind": "helfer",
+      "bereich": "helfer",
+      "anchor": "unten",
+      "file": "zeichnungen/helfer-steven.png",
+      "size": {
+        "w": 768,
+        "h": 678
+      },
+      "palette": [
+        "#fcf7ea",
+        "#e6efd1",
+        "#d0e7b5",
+        "#aed88f",
+        "#80b76d",
+        "#f7f293"
+      ],
+      "collision": {
+        "x": 0.008,
+        "y": 0.029,
+        "w": 0.964,
+        "h": 0.971
+      },
+      "source": "Helfer/steven.png",
+      "eng": {
+        "k": 17,
+        "rand": 7,
+        "rotWeg": true
+      }
+    },
+    {
+      "id": "helfer-stevenzahnbuerste",
+      "artist": "Kinder",
+      "name": "stevenzahnbuerste",
+      "kind": "helfer",
+      "bereich": "helfer",
+      "anchor": "unten",
+      "file": "zeichnungen/helfer-stevenzahnbuerste.png",
+      "size": {
+        "w": 164,
+        "h": 768
+      },
+      "palette": [
+        "#fef4e8",
+        "#fea7c1",
+        "#fef8ce",
+        "#fe8ca8",
+        "#fecdd5",
+        "#fef8b5"
+      ],
+      "collision": {
+        "x": 0.024,
+        "y": 0.005,
+        "w": 0.951,
+        "h": 0.99
+      },
+      "source": "Helfer/stevenzahnbuerste.png"
+    },
+    {
+      "id": "gegner-gaehnwurm",
+      "artist": "Claude (Entwurf)",
+      "name": "Gähnwurm",
+      "kind": "gegner",
+      "bereich": "gegner",
+      "entwurf": true,
+      "description": "Wurm aus dem Erdhügel: taucht auf, gähnt eine Gähn-Wolke (macht müde). Draufspringen, wenn er draußen ist.",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-gaehnwurm.png",
+      "size": {
+        "w": 768,
+        "h": 764
+      },
+      "palette": [
+        "#edb8ba",
+        "#c3a48e",
+        "#f5d2cf",
+        "#fdf4e9",
+        "#84716e",
+        "#64393d"
+      ],
+      "collision": {
+        "x": 0.01,
+        "y": 0.01,
+        "w": 0.979,
+        "h": 0.979
+      },
+      "source": "pipeline/entwuerfe.py"
+    },
+    {
+      "id": "gegner-schnecke",
+      "artist": "Claude (Entwurf)",
+      "name": "Schnarch-Schnecke",
+      "kind": "gegner",
+      "bereich": "gegner",
+      "entwurf": true,
+      "description": "Schnarcht beim Kriechen, rutscht im Haus los. Robust: zweimal draufspringen.",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-schnecke.png",
+      "size": {
+        "w": 768,
+        "h": 489
+      },
+      "palette": [
+        "#f8c380",
+        "#eade9f",
+        "#fcf6e8",
+        "#f3e7c0",
+        "#a1998a",
+        "#685c51"
+      ],
+      "collision": {
+        "x": 0.008,
+        "y": 0.012,
+        "w": 0.992,
+        "h": 0.975
+      },
+      "source": "pipeline/entwuerfe.py"
+    },
+    {
+      "id": "gegner-grummel",
+      "artist": "Claude (Entwurf)",
+      "name": "Grummel-Brocken",
+      "kind": "gegner",
+      "bereich": "gegner",
+      "entwurf": true,
+      "description": "Wütender Stein mit Glut-Rissen, rollt und donnert los. Erst abkühlen (Aktion A), dann draufspringen.",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-grummel.png",
+      "size": {
+        "w": 746,
+        "h": 652
+      },
+      "palette": [
+        "#fdf6ea",
+        "#e7ddd0",
+        "#d3c8b9",
+        "#8e8780",
+        "#5e4f44",
+        "#dead5f"
+      ],
+      "collision": {
+        "x": 0.011,
+        "y": 0.012,
+        "w": 0.979,
+        "h": 0.975
+      },
+      "source": "pipeline/entwuerfe.py"
+    },
+    {
+      "id": "gegner-glutspucker",
+      "artist": "Claude (Entwurf)",
+      "name": "Glut-Spucker",
+      "kind": "gegner",
+      "bereich": "gegner",
+      "entwurf": true,
+      "description": "Kleiner Vulkan, spuckt Glut im Bogen. Zweimal Aktion A.",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-glutspucker.png",
+      "size": {
+        "w": 655,
+        "h": 729
+      },
+      "palette": [
+        "#c8987e",
+        "#debfab",
+        "#fcf5e8",
+        "#827168",
+        "#52352b",
+        "#c56232"
+      ],
+      "collision": {
+        "x": 0.012,
+        "y": 0.011,
+        "w": 0.977,
+        "h": 0.978
+      },
+      "source": "pipeline/entwuerfe.py"
+    },
+    {
+      "id": "gegner-glotzkasten",
+      "artist": "Claude (Entwurf)",
+      "name": "Glotz-Kasten",
+      "kind": "gegner",
+      "bereich": "gegner",
+      "entwurf": true,
+      "description": "Alter Fernseher, sendet Störwellen über den Boden (drüberspringen). Draufspringen, dann Aktion A (abschalten).",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-glotzkasten.png",
+      "size": {
+        "w": 602,
+        "h": 768
+      },
+      "palette": [
+        "#bfbfbc",
+        "#d6d8d4",
+        "#faf5ea",
+        "#98a7ac",
+        "#7c7a7a",
+        "#4e4e50"
+      ],
+      "collision": {
+        "x": 0.012,
+        "y": 0.009,
+        "w": 0.977,
+        "h": 0.982
+      },
+      "source": "pipeline/entwuerfe.py"
+    },
+    {
+      "id": "gegner-klickdrohne",
+      "artist": "Claude (Entwurf)",
+      "name": "Klick-Drohne",
+      "kind": "gegner",
+      "bereich": "gegner",
+      "entwurf": true,
+      "description": "Fliegende Computermaus, stürzt sich herab. Aktion A holt sie runter, dann draufspringen.",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.66
+      },
+      "file": "zeichnungen/gegner-klickdrohne.png",
+      "size": {
+        "w": 768,
+        "h": 512
+      },
+      "palette": [
+        "#b0bfd1",
+        "#d1d8dd",
+        "#faf5eb",
+        "#706d70",
+        "#989799",
+        "#424144"
+      ],
+      "collision": {
+        "x": 0.01,
+        "y": 0.016,
+        "w": 0.979,
+        "h": 0.969
+      },
+      "source": "pipeline/entwuerfe.py"
+    },
+    {
+      "id": "bewohner-coco",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Coco",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "description": "Coco, der Hahn mit Baskenmütze: kräht jeden Morgen, die Gähn-Wolken haben sein Kikeriki geklaut.",
+      "file": "zeichnungen/bewohner-coco.png",
+      "size": {
+        "w": 506,
+        "h": 640
+      },
+      "palette": [
+        "#efb13f",
+        "#d26035",
+        "#f7f4ed",
+        "#27304f",
+        "#2e787a",
+        "#e0afac"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.005,
+        "w": 0.992,
+        "h": 0.992
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 2,
+        "facesLeft": false,
+        "legLine": 0.837,
+        "joints": {
+          "fussL": {
+            "x": 0.456,
+            "y": 0.961
+          },
+          "fussR": {
+            "x": 0.63,
+            "y": 0.961
+          }
+        },
+        "regions": [
+          {
+            "name": "kopf",
+            "pivot": {
+              "x": 0.67,
+              "y": 0.562
+            },
+            "poly": [
+              {
+                "x": 0.331,
+                "y": 0.0
+              },
+              {
+                "x": 1.042,
+                "y": 0.0
+              },
+              {
+                "x": 1.042,
+                "y": 0.569
+              },
+              {
+                "x": 0.331,
+                "y": 0.569
+              }
+            ],
+            "feather": 0.04
+          },
+          {
+            "name": "schwanz",
+            "pivot": {
+              "x": 0.364,
+              "y": 0.667
+            },
+            "poly": [
+              {
+                "x": -0.017,
+                "y": 0.484
+              },
+              {
+                "x": 0.389,
+                "y": 0.484
+              },
+              {
+                "x": 0.389,
+                "y": 0.797
+              },
+              {
+                "x": -0.017,
+                "y": 0.797
+              }
+            ],
+            "feather": 0.05
+          }
+        ]
+      }
+    },
+    {
+      "id": "bewohner-moule",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Madame Moule",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "description": "Muschel-Dame mit Strohhut und Eimer: sammelt bei Ebbe Muscheln am Strand.",
+      "file": "zeichnungen/bewohner-moule.png",
+      "size": {
+        "w": 566,
+        "h": 640
+      },
+      "palette": [
+        "#385391",
+        "#f5f1eb",
+        "#587abe",
+        "#e9b788",
+        "#e24749",
+        "#322524"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.003,
+        "w": 0.993,
+        "h": 0.992
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 2,
+        "facesLeft": false,
+        "legLine": 0.874,
+        "joints": {
+          "fussL": {
+            "x": 0.394,
+            "y": 0.959
+          },
+          "fussR": {
+            "x": 0.557,
+            "y": 0.959
+          }
+        },
+        "regions": [
+          {
+            "name": "arm",
+            "pivot": {
+              "x": 0.181,
+              "y": 0.598
+            },
+            "poly": [
+              {
+                "x": -0.004,
+                "y": 0.361
+              },
+              {
+                "x": 0.211,
+                "y": 0.361
+              },
+              {
+                "x": 0.211,
+                "y": 0.637
+              },
+              {
+                "x": -0.004,
+                "y": 0.637
+              }
+            ],
+            "feather": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "bewohner-rosalie",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Rosalie",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "description": "Rosalie, die Robbe mit Ringel-Schal: wohnt in der Bucht an der Opalküste, sucht ihren Ball.",
+      "file": "zeichnungen/bewohner-rosalie.png",
+      "size": {
+        "w": 516,
+        "h": 640
+      },
+      "palette": [
+        "#93a0af",
+        "#cdcfd6",
+        "#f5f3ed",
+        "#74808d",
+        "#29385e",
+        "#241d22"
+      ],
+      "collision": {
+        "x": 0.006,
+        "y": 0.003,
+        "w": 0.99,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 1,
+        "facesLeft": false,
+        "regions": [
+          {
+            "name": "flosse",
+            "pivot": {
+              "x": 0.811,
+              "y": 0.647
+            },
+            "poly": [
+              {
+                "x": 0.778,
+                "y": 0.594
+              },
+              {
+                "x": 1.042,
+                "y": 0.594
+              },
+              {
+                "x": 1.042,
+                "y": 0.78
+              },
+              {
+                "x": 0.778,
+                "y": 0.78
+              }
+            ],
+            "feather": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "bewohner-noisette",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Noisette",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "description": "Noisette, das Eichhörnchen mit Baskenmütze: klettert, zeigt Kletterwege, sammelt Haselnüsse.",
+      "file": "zeichnungen/bewohner-noisette.png",
+      "size": {
+        "w": 521,
+        "h": 640
+      },
+      "palette": [
+        "#d97a41",
+        "#bd5926",
+        "#f7f4ec",
+        "#edc3a1",
+        "#262e4b",
+        "#806a3a"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.003,
+        "w": 0.99,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 2,
+        "facesLeft": false,
+        "legLine": 0.909,
+        "joints": {
+          "fussL": {
+            "x": 0.54,
+            "y": 0.963
+          },
+          "fussR": {
+            "x": 0.757,
+            "y": 0.963
+          }
+        },
+        "regions": [
+          {
+            "name": "schwanz",
+            "pivot": {
+              "x": 0.473,
+              "y": 0.828
+            },
+            "poly": [
+              {
+                "x": 0.023,
+                "y": 0.149
+              },
+              {
+                "x": 0.54,
+                "y": 0.149
+              },
+              {
+                "x": 0.54,
+                "y": 0.923
+              },
+              {
+                "x": 0.023,
+                "y": 0.923
+              }
+            ],
+            "feather": 0.05
+          }
+        ]
+      }
+    },
+    {
+      "id": "fund-note",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Kikeriki-Note",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "description": "Cocos Note (Nebengeschichte wiese-1)",
+      "file": "zeichnungen/fund-note.png",
+      "size": {
+        "w": 409,
+        "h": 601
+      },
+      "palette": [
+        "#9c4edc",
+        "#7b2cbe",
+        "#f9f6ec",
+        "#e0ddd4",
+        "#c47bfa",
+        "#a593ab"
+      ],
+      "collision": {
+        "x": 0.005,
+        "y": 0.005,
+        "w": 0.99,
+        "h": 0.992
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-muschel",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Muschel",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "description": "Muschel für Madame Moule (Nebengeschichte wiese-2)",
+      "file": "zeichnungen/fund-muschel.png",
+      "size": {
+        "w": 640,
+        "h": 409
+      },
+      "palette": [
+        "#fd8e6a",
+        "#f78865",
+        "#fbb28a",
+        "#ec815f",
+        "#f9f5eb",
+        "#dbd5cb"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.005,
+        "w": 0.994,
+        "h": 0.99
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-ball",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Wasserball",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "description": "Rosalies Ball (Nebengeschichte wiese-3)",
+      "file": "zeichnungen/fund-ball.png",
+      "size": {
+        "w": 640,
+        "h": 636
+      },
+      "palette": [
+        "#fbfaf6",
+        "#2a9d8f",
+        "#e53946",
+        "#4361ee",
+        "#fbcf66",
+        "#dfded9"
+      ],
+      "collision": {
+        "x": 0.005,
+        "y": 0.005,
+        "w": 0.991,
+        "h": 0.992
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-nuss",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Haselnuss",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "description": "Haselnuss für Noisette (Nebengeschichte wiese-5)",
+      "file": "zeichnungen/fund-nuss.png",
+      "size": {
+        "w": 452,
+        "h": 640
+      },
+      "palette": [
+        "#9f652e",
+        "#d8a05b",
+        "#f9f5eb",
+        "#bd8452",
+        "#7a5029",
+        "#dad4c9"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.003,
+        "w": 0.991,
+        "h": 0.992
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-kette",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Muschel-Kette",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "description": "Fundstück wiese-2: Geschenk von Madame Moule",
+      "file": "zeichnungen/fund-kette.png",
+      "size": {
+        "w": 640,
+        "h": 326
+      },
+      "palette": [
+        "#f48764",
+        "#fbf7ee",
+        "#f5e3e1",
+        "#f7af89",
+        "#7c6059",
+        "#d4cdc6"
+      ],
+      "collision": {
+        "x": 0.005,
+        "y": 0.006,
+        "w": 0.991,
+        "h": 0.988
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-muetze",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Baskenmütze",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "description": "Fundstück wiese-5: Geschenk von Noisette",
+      "file": "zeichnungen/fund-muetze.png",
+      "size": {
+        "w": 640,
+        "h": 304
+      },
+      "palette": [
+        "#22335d",
+        "#f9f5ec",
+        "#59a54a",
+        "#d7d4cc",
+        "#141f3c",
+        "#7d848a"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.007,
+        "w": 0.994,
+        "h": 0.984
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "bewohner-bernard",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Bernard",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "welt": "vulkan",
+      "description": "Bernard, der Steinbock-Bergführer mit roter Baskenmütze, Seil und Fernrohr: kennt jeden sicheren Pfad am Vulkan; von den Klippen sieht er England.",
+      "file": "zeichnungen/bewohner-bernard.png",
+      "size": {
+        "w": 449,
+        "h": 640
+      },
+      "palette": [
+        "#cf9f66",
+        "#f8f6ee",
+        "#ead6c0",
+        "#8e6a43",
+        "#d42839",
+        "#3c2c27"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.003,
+        "w": 0.991,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 2,
+        "facesLeft": false,
+        "legLine": 0.845,
+        "joints": {
+          "fussL": {
+            "x": 0.325,
+            "y": 0.963
+          },
+          "fussR": {
+            "x": 0.511,
+            "y": 0.963
+          },
+          "kopf": {
+            "x": 0.477,
+            "y": 0.406
+          }
+        },
+        "regions": [
+          {
+            "name": "kopf",
+            "pivot": {
+              "x": 0.46,
+              "y": 0.622
+            },
+            "poly": [
+              {
+                "x": 0.037,
+                "y": 0.05
+              },
+              {
+                "x": 0.933,
+                "y": 0.05
+              },
+              {
+                "x": 0.933,
+                "y": 0.637
+              },
+              {
+                "x": 0.037,
+                "y": 0.637
+              }
+            ],
+            "feather": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "bewohner-zicklein",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Zicklein",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "welt": "vulkan",
+      "description": "Eins von Bernards drei Zicklein: versteckt sich in vulkan-1, später springen sie an den Felswänden.",
+      "file": "zeichnungen/bewohner-zicklein.png",
+      "size": {
+        "w": 531,
+        "h": 530
+      },
+      "palette": [
+        "#f0e4d0",
+        "#fbf6ea",
+        "#ddc4ab",
+        "#46332c",
+        "#c5a180",
+        "#d52939"
+      ],
+      "collision": {
+        "x": 0.006,
+        "y": 0.004,
+        "w": 0.989,
+        "h": 0.991
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 2,
+        "facesLeft": false,
+        "legLine": 0.726,
+        "joints": {
+          "fussL": {
+            "x": 0.209,
+            "y": 0.953
+          },
+          "fussR": {
+            "x": 0.597,
+            "y": 0.953
+          },
+          "kopf": {
+            "x": 0.699,
+            "y": 0.289
+          }
+        },
+        "regions": [
+          {
+            "name": "kopf",
+            "pivot": {
+              "x": 0.576,
+              "y": 0.496
+            },
+            "poly": [
+              {
+                "x": 0.36,
+                "y": 0.025
+              },
+              {
+                "x": 0.981,
+                "y": 0.025
+              },
+              {
+                "x": 0.981,
+                "y": 0.553
+              },
+              {
+                "x": 0.36,
+                "y": 0.553
+              }
+            ],
+            "feather": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "bewohner-marcel",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Marcel",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "welt": "vulkan",
+      "description": "Marcel, der Maulwurf-Bergmann mit Grubenhelm und Laterne: gräbt Tunnel, warnt vor heißen Stellen.",
+      "file": "zeichnungen/bewohner-marcel.png",
+      "size": {
+        "w": 427,
+        "h": 640
+      },
+      "palette": [
+        "#57495c",
+        "#e5b62c",
+        "#f4f1e7",
+        "#86768b",
+        "#eaa6af",
+        "#cf2738"
+      ],
+      "collision": {
+        "x": 0.005,
+        "y": 0.003,
+        "w": 0.991,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 2,
+        "facesLeft": false,
+        "legLine": 0.881,
+        "joints": {
+          "fussL": {
+            "x": 0.285,
+            "y": 0.97
+          },
+          "fussR": {
+            "x": 0.525,
+            "y": 0.97
+          },
+          "kopf": {
+            "x": 0.455,
+            "y": 0.357
+          },
+          "hand": {
+            "x": 0.68,
+            "y": 0.734
+          }
+        },
+        "regions": [
+          {
+            "name": "arm",
+            "pivot": {
+              "x": 0.614,
+              "y": 0.721
+            },
+            "poly": [
+              {
+                "x": 0.61,
+                "y": 0.68
+              },
+              {
+                "x": 0.823,
+                "y": 0.68
+              },
+              {
+                "x": 0.823,
+                "y": 0.932
+              },
+              {
+                "x": 0.61,
+                "y": 0.932
+              }
+            ],
+            "feather": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "bewohner-brioche",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Brioche",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "welt": "vulkan",
+      "description": "Brioche, der Bäcker-Drache mit Kochmütze und Zwirbelbart: backt in der Vulkanwärme Croissants, Macarons und Bonbons; der Wöwe hat alles genascht.",
+      "file": "zeichnungen/bewohner-brioche.png",
+      "size": {
+        "w": 494,
+        "h": 640
+      },
+      "palette": [
+        "#f9f6ef",
+        "#da6338",
+        "#ea9c58",
+        "#dfd8cf",
+        "#e6968e",
+        "#382721"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.003,
+        "w": 0.992,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 2,
+        "facesLeft": false,
+        "legLine": 0.902,
+        "joints": {
+          "fussL": {
+            "x": 0.376,
+            "y": 0.972
+          },
+          "fussR": {
+            "x": 0.569,
+            "y": 0.972
+          },
+          "kopf": {
+            "x": 0.523,
+            "y": 0.413
+          },
+          "hand": {
+            "x": 0.693,
+            "y": 0.707
+          }
+        },
+        "regions": [
+          {
+            "name": "schwanz",
+            "pivot": {
+              "x": 0.309,
+              "y": 0.862
+            },
+            "poly": [
+              {
+                "x": 0.005,
+                "y": 0.672
+              },
+              {
+                "x": 0.325,
+                "y": 0.672
+              },
+              {
+                "x": 0.325,
+                "y": 0.919
+              },
+              {
+                "x": 0.005,
+                "y": 0.919
+              }
+            ],
+            "feather": 0.05
+          },
+          {
+            "name": "kopf",
+            "pivot": {
+              "x": 0.508,
+              "y": 0.627
+            },
+            "poly": [
+              {
+                "x": 0.187,
+                "y": 0.013
+              },
+              {
+                "x": 0.995,
+                "y": 0.013
+              },
+              {
+                "x": 0.995,
+                "y": 0.636
+              },
+              {
+                "x": 0.187,
+                "y": 0.636
+              }
+            ],
+            "feather": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "bewohner-pierre",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Pierre",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "welt": "vulkan",
+      "description": "Pierre, der Boule-Brocken: brummiger Stein mit Moos-Schopf und Vichy-Halstuch, spielt Boule und lernt, ruhig zu bleiben.",
+      "file": "zeichnungen/bewohner-pierre.png",
+      "size": {
+        "w": 640,
+        "h": 608
+      },
+      "palette": [
+        "#98938b",
+        "#f5f3eb",
+        "#717a61",
+        "#c6b9b9",
+        "#dc4c4c",
+        "#2d2425"
+      ],
+      "collision": {
+        "x": 0.005,
+        "y": 0.003,
+        "w": 0.992,
+        "h": 0.992
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 1,
+        "facesLeft": false,
+        "joints": {
+          "fussL": {
+            "x": 0.321,
+            "y": 0.959
+          },
+          "fussR": {
+            "x": 0.558,
+            "y": 0.959
+          },
+          "kopf": {
+            "x": 0.461,
+            "y": 0.416
+          },
+          "hand": {
+            "x": 0.8,
+            "y": 0.573
+          }
+        },
+        "regions": [
+          {
+            "name": "arm",
+            "pivot": {
+              "x": 0.779,
+              "y": 0.56
+            },
+            "poly": [
+              {
+                "x": 0.752,
+                "y": 0.496
+              },
+              {
+                "x": 0.998,
+                "y": 0.496
+              },
+              {
+                "x": 0.998,
+                "y": 0.767
+              },
+              {
+                "x": 0.752,
+                "y": 0.767
+              }
+            ],
+            "feather": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "fund-kristall",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Glüh-Kristall",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "vulkan",
+      "description": "Glüh-Kristall für Marcels Lampe (Nebengeschichte vulkan-2)",
+      "file": "zeichnungen/fund-kristall.png",
+      "size": {
+        "w": 565,
+        "h": 640
+      },
+      "palette": [
+        "#fbdf8a",
+        "#fbbe69",
+        "#fbb603",
+        "#fa9e1c",
+        "#78695c",
+        "#f6f1e1"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.003,
+        "w": 0.993,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-croissant",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Croissant",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "vulkan",
+      "description": "Croissant von Brioche, vom Wind verweht (Nebengeschichte vulkan-3)",
+      "file": "zeichnungen/fund-croissant.png",
+      "size": {
+        "w": 640,
+        "h": 296
+      },
+      "palette": [
+        "#e3a241",
+        "#d89b3e",
+        "#b8762b",
+        "#f8f5eb",
+        "#efc16d",
+        "#d9d3c7"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.007,
+        "w": 0.994,
+        "h": 0.986
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-boule",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Boule-Kugel",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "vulkan",
+      "description": "Pierres Boule-Kugel (Nebengeschichte vulkan-5)",
+      "file": "zeichnungen/fund-boule.png",
+      "size": {
+        "w": 640,
+        "h": 639
+      },
+      "palette": [
+        "#c0c6cd",
+        "#c7cdd5",
+        "#8a929c",
+        "#b8bec5",
+        "#fbf9f4",
+        "#e8e5dd"
+      ],
+      "collision": {
+        "x": 0.005,
+        "y": 0.003,
+        "w": 0.992,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-macaron",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Angebissener Macaron",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "vulkan",
+      "description": "Fundstück vulkan-2: Marcel findet ihn im Tunnel. Wer hat da reingebissen?",
+      "file": "zeichnungen/fund-macaron.png",
+      "size": {
+        "w": 640,
+        "h": 384
+      },
+      "palette": [
+        "#eea3bd",
+        "#f8a9c5",
+        "#f8f4e9",
+        "#f3cbd7",
+        "#db86a3",
+        "#b87189"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.008,
+        "w": 0.994,
+        "h": 0.984
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-rahmen",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Bild vom kleinen Löwen",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "vulkan",
+      "description": "Fundstück vulkan-5: Pierres altes Bild, darin der Wöwe ganz klein (Zeichnung gegner-leuchtwig verkleinert)",
+      "file": "zeichnungen/fund-rahmen.png",
+      "size": {
+        "w": 548,
+        "h": 640
+      },
+      "palette": [
+        "#fdf9e7",
+        "#f6efdd",
+        "#d19e17",
+        "#a67a0d",
+        "#e3bd66",
+        "#ddd5c1"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.003,
+        "w": 0.993,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 1,
+        "joints": {
+          "bildLO": {
+            "x": 0.205,
+            "y": 0.182
+          },
+          "bildRU": {
+            "x": 0.797,
+            "y": 0.82
+          }
+        }
+      }
+    },
+    {
+      "id": "fund-opal",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Opal-Stein",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "vulkan",
+      "description": "Fundstück geheimvulkan-1: schimmert wie das Meer der Opalküste",
+      "file": "zeichnungen/fund-opal.png",
+      "size": {
+        "w": 640,
+        "h": 542
+      },
+      "palette": [
+        "#8ecdcf",
+        "#f4c8d8",
+        "#c3a7df",
+        "#b4e38c",
+        "#f9f6ee",
+        "#a1d2fb"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.004,
+        "w": 0.994,
+        "h": 0.991
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "bewohner-babette",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Babette",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "welt": "winter",
+      "description": "Babette, die Schneehäsin mit Strickschal und Baskenmütze: glotzte vor einem Flimmer-Kasten, baut jetzt wieder Schneemänner.",
+      "file": "zeichnungen/bewohner-babette.png",
+      "size": {
+        "w": 365,
+        "h": 640
+      },
+      "palette": [
+        "#d8e0eb",
+        "#f6f6f4",
+        "#d6b3bd",
+        "#eb962d",
+        "#d3323e",
+        "#2f2525"
+      ],
+      "collision": {
+        "x": 0.005,
+        "y": 0.002,
+        "w": 0.989,
+        "h": 0.995
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 2,
+        "facesLeft": false,
+        "legLine": 0.906,
+        "joints": {
+          "fussL": {
+            "x": 0.293,
+            "y": 0.971
+          },
+          "fussR": {
+            "x": 0.561,
+            "y": 0.971
+          },
+          "kopf": {
+            "x": 0.487,
+            "y": 0.457
+          },
+          "hand": {
+            "x": 0.712,
+            "y": 0.771
+          }
+        },
+        "regions": [
+          {
+            "name": "ohren",
+            "pivot": {
+              "x": 0.448,
+              "y": 0.302
+            },
+            "poly": [
+              {
+                "x": 0.177,
+                "y": 0.003
+              },
+              {
+                "x": 0.758,
+                "y": 0.003
+              },
+              {
+                "x": 0.758,
+                "y": 0.302
+              },
+              {
+                "x": 0.177,
+                "y": 0.302
+              }
+            ],
+            "feather": 0.05
+          },
+          {
+            "name": "kopf",
+            "pivot": {
+              "x": 0.467,
+              "y": 0.647
+            },
+            "poly": [
+              {
+                "x": 0.021,
+                "y": 0.003
+              },
+              {
+                "x": 1.03,
+                "y": 0.003
+              },
+              {
+                "x": 1.03,
+                "y": 0.656
+              },
+              {
+                "x": 0.021,
+                "y": 0.656
+              }
+            ],
+            "feather": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "bewohner-lilou",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Lilou",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "welt": "winter",
+      "description": "Lilou, die Spitzen-Spinne: häkelt bunte Spitze wie in Calais; das Grau hat ihre Fäden grau gemacht.",
+      "file": "zeichnungen/bewohner-lilou.png",
+      "size": {
+        "w": 640,
+        "h": 514
+      },
+      "palette": [
+        "#7367d6",
+        "#f9f6ef",
+        "#544bb5",
+        "#deb9c5",
+        "#302527",
+        "#cd2636"
+      ],
+      "collision": {
+        "x": 0.005,
+        "y": 0.004,
+        "w": 0.992,
+        "h": 0.992
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 1,
+        "facesLeft": false,
+        "joints": {
+          "fussL": {
+            "x": 0.291,
+            "y": 0.94
+          },
+          "fussR": {
+            "x": 0.611,
+            "y": 0.94
+          },
+          "kopf": {
+            "x": 0.505,
+            "y": 0.38
+          },
+          "hand": {
+            "x": 0.823,
+            "y": 0.466
+          }
+        },
+        "regions": [
+          {
+            "name": "arm",
+            "pivot": {
+              "x": 0.677,
+              "y": 0.512
+            },
+            "poly": [
+              {
+                "x": 0.664,
+                "y": 0.315
+              },
+              {
+                "x": 0.995,
+                "y": 0.315
+              },
+              {
+                "x": 0.995,
+                "y": 0.759
+              },
+              {
+                "x": 0.664,
+                "y": 0.759
+              }
+            ],
+            "feather": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "bewohner-emile",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Émile",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "welt": "winter",
+      "description": "Émile, die Akkordeon-Schnecke: sein Haus ist ein Akkordeon; schüchtern, war im Winterschlaf, Musik weckt ihn.",
+      "file": "zeichnungen/bewohner-emile.png",
+      "size": {
+        "w": 640,
+        "h": 624
+      },
+      "palette": [
+        "#90d1c4",
+        "#f1eee7",
+        "#b11a2c",
+        "#28314f",
+        "#77b2a8",
+        "#e78d63"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.003,
+        "w": 0.994,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 1,
+        "facesLeft": false,
+        "joints": {
+          "fussL": {
+            "x": 0.232,
+            "y": 0.98
+          },
+          "fussR": {
+            "x": 0.823,
+            "y": 0.98
+          },
+          "kopf": {
+            "x": 0.754,
+            "y": 0.381
+          }
+        },
+        "regions": [
+          {
+            "name": "kopf",
+            "pivot": {
+              "x": 0.746,
+              "y": 0.644
+            },
+            "poly": [
+              {
+                "x": 0.566,
+                "y": 0.012
+              },
+              {
+                "x": 0.951,
+                "y": 0.012
+              },
+              {
+                "x": 0.951,
+                "y": 0.657
+              },
+              {
+                "x": 0.566,
+                "y": 0.657
+              }
+            ],
+            "feather": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "bewohner-margot",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Margot",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "welt": "winter",
+      "description": "Margot, die Möwe: Leuchtturm-Wärterin von Calais mit Marinière und Kapitänsmütze; ihr Leuchtturm flimmert grau.",
+      "file": "zeichnungen/bewohner-margot.png",
+      "size": {
+        "w": 488,
+        "h": 640
+      },
+      "palette": [
+        "#f2f2f1",
+        "#29385e",
+        "#b0b8c1",
+        "#eabd46",
+        "#302225",
+        "#f19293"
+      ],
+      "collision": {
+        "x": 0.006,
+        "y": 0.003,
+        "w": 0.988,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py",
+      "rig": {
+        "level": 2,
+        "facesLeft": false,
+        "legLine": 0.911,
+        "joints": {
+          "fussL": {
+            "x": 0.356,
+            "y": 0.971
+          },
+          "fussR": {
+            "x": 0.558,
+            "y": 0.971
+          },
+          "kopf": {
+            "x": 0.513,
+            "y": 0.339
+          },
+          "hand": {
+            "x": 0.774,
+            "y": 0.751
+          }
+        },
+        "regions": [
+          {
+            "name": "fluegel",
+            "pivot": {
+              "x": 0.61,
+              "y": 0.672
+            },
+            "poly": [
+              {
+                "x": 0.582,
+                "y": 0.618
+              },
+              {
+                "x": 0.966,
+                "y": 0.618
+              },
+              {
+                "x": 0.966,
+                "y": 0.964
+              },
+              {
+                "x": 0.582,
+                "y": 0.964
+              }
+            ],
+            "feather": 0.04
+          },
+          {
+            "name": "kopf",
+            "pivot": {
+              "x": 0.495,
+              "y": 0.581
+            },
+            "poly": [
+              {
+                "x": 0.129,
+                "y": -0.007
+              },
+              {
+                "x": 1.001,
+                "y": -0.007
+              },
+              {
+                "x": 1.001,
+                "y": 0.592
+              },
+              {
+                "x": 0.129,
+                "y": 0.592
+              }
+            ],
+            "feather": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "fund-moehre",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Möhre",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "winter",
+      "description": "Möhre für Babettes Schneemann (Nebengeschichte winter-1)",
+      "file": "zeichnungen/fund-moehre.png",
+      "size": {
+        "w": 455,
+        "h": 640
+      },
+      "palette": [
+        "#f6742d",
+        "#eb6e2a",
+        "#53b788",
+        "#f8f4eb",
+        "#d7d3c9",
+        "#f19c67"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.003,
+        "w": 0.991,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-garn",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Garnrolle",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "winter",
+      "description": "Bunte Garnrolle für Lilou (Nebengeschichte winter-2)",
+      "file": "zeichnungen/fund-garn.png",
+      "size": {
+        "w": 635,
+        "h": 640
+      },
+      "palette": [
+        "#e7456b",
+        "#b7814e",
+        "#0dada9",
+        "#9d4edc",
+        "#fbd066",
+        "#f2eee4"
+      ],
+      "collision": {
+        "x": 0.005,
+        "y": 0.003,
+        "w": 0.992,
+        "h": 0.992
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-gloeckchen",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Eis-Glöckchen",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "winter",
+      "description": "Eis-Glöckchen, das Émile weckt (Nebengeschichte winter-3)",
+      "file": "zeichnungen/fund-gloeckchen.png",
+      "size": {
+        "w": 614,
+        "h": 640
+      },
+      "palette": [
+        "#a7d8da",
+        "#8ec9e4",
+        "#f7f9f7",
+        "#e3eae6",
+        "#cc2736",
+        "#437696"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.003,
+        "w": 0.993,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-farbglas",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Farbglas",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "winter",
+      "description": "Farbglas für Margots Leuchtturm (Nebengeschichte winter-5)",
+      "file": "zeichnungen/fund-farbglas.png",
+      "size": {
+        "w": 640,
+        "h": 640
+      },
+      "palette": [
+        "#ed476e",
+        "#d19d17",
+        "#f38a6a",
+        "#f8ce66",
+        "#0abda4",
+        "#f4f1e9"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.005,
+        "w": 0.992,
+        "h": 0.991
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-spitzenherz",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Spitzen-Herz",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "winter",
+      "description": "Fundstück winter-2: Lilou häkelt es aus bunter Spitze wie in Calais",
+      "file": "zeichnungen/fund-spitzenherz.png",
+      "size": {
+        "w": 601,
+        "h": 640
+      },
+      "palette": [
+        "#fefdf7",
+        "#faf6ee",
+        "#efebe3",
+        "#d5d2ca",
+        "#d42b3c",
+        "#c99191"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.003,
+        "w": 0.993,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-laterne",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Taschen-Laterne",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "winter",
+      "description": "Fundstück winter-5: Margots kleine Laterne, damit findet man immer nach Hause",
+      "file": "zeichnungen/fund-laterne.png",
+      "size": {
+        "w": 497,
+        "h": 640
+      },
+      "palette": [
+        "#fbd85a",
+        "#f7f1d0",
+        "#c8952c",
+        "#d62939",
+        "#906b1d",
+        "#fbb703"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.005,
+        "w": 0.992,
+        "h": 0.992
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "fund-drachen",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Drachen",
+      "kind": "fundstueck",
+      "bereich": "fund",
+      "welt": "winter",
+      "description": "Fundstück geheimwinter-1: an der Küste lassen alle Drachen steigen",
+      "file": "zeichnungen/fund-drachen.png",
+      "size": {
+        "w": 516,
+        "h": 640
+      },
+      "palette": [
+        "#f9cf66",
+        "#1289b0",
+        "#ec476e",
+        "#f3efe6",
+        "#07d49e",
+        "#a17342"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.003,
+        "w": 0.992,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "bewohner-haus-hoehle",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Höhlen-Haus",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "rolle": "behausung",
+      "welt": "vulkan",
+      "description": "Behausung am Vulkan: Höhle in der Felswand mit runder Tür, blauen Läden, Laterne und Leiter",
+      "file": "zeichnungen/bewohner-haus-hoehle.png",
+      "size": {
+        "w": 640,
+        "h": 561
+      },
+      "palette": [
+        "#8b7a6d",
+        "#9e612d",
+        "#706763",
+        "#a59281",
+        "#f4f0e7",
+        "#f6e095"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.004,
+        "w": 0.994,
+        "h": 0.995
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "bewohner-haus-fischer",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Fischerhäuschen",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "rolle": "behausung",
+      "welt": "winter",
+      "description": "Behausung im Winter: Fischerhäuschen im Schnee mit blauen Läden und Spitzengardine",
+      "file": "zeichnungen/bewohner-haus-fischer.png",
+      "size": {
+        "w": 607,
+        "h": 640
+      },
+      "palette": [
+        "#f7f5f1",
+        "#bd111e",
+        "#3e70b6",
+        "#d6d3cd",
+        "#f6d259",
+        "#9f5e42"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.003,
+        "w": 0.993,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "bewohner-schneemann",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Babettes Schneemann",
+      "kind": "bewohner",
+      "bereich": "bewohner",
+      "rolle": "leben",
+      "welt": "winter",
+      "description": "Leben im Winter: Schneemann mit Möhren-Nase und Baskenmütze, den Babette selbst gebaut hat (Ziel winter-1, Hintergrund)",
+      "file": "zeichnungen/bewohner-schneemann.png",
+      "size": {
+        "w": 490,
+        "h": 640
+      },
+      "palette": [
+        "#f6f8fa",
+        "#e9ecef",
+        "#233054",
+        "#c3bcbc",
+        "#734f36",
+        "#f17530"
+      ],
+      "collision": {
+        "x": 0.004,
+        "y": 0.003,
+        "w": 0.992,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "leben-baumhaus",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Baumhaus",
+      "kind": "leben",
+      "bereich": "leben",
+      "description": "Häuschen der Wald-Bewohner auf einem Baumstamm (Leben im Hintergrund, Wald)",
+      "file": "zeichnungen/leben-baumhaus.png",
+      "size": {
+        "w": 353,
+        "h": 640
+      },
+      "palette": [
+        "#66af4f",
+        "#815537",
+        "#d09b65",
+        "#f2edde",
+        "#e53946",
+        "#407dc7"
+      ],
+      "collision": {
+        "x": 0.006,
+        "y": 0.003,
+        "w": 0.989,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "leben-strandhaus",
+      "artist": "Claude (Entwurf)",
+      "entwurf": true,
+      "stil": "papercut",
+      "anchor": "unten",
+      "name": "Strand-Häuschen",
+      "kind": "leben",
+      "bereich": "leben",
+      "description": "Gestreiftes Strand-Häuschen wie in Wimereux (Leben im Hintergrund, Meer, Insel, Promenade)",
+      "file": "zeichnungen/leben-strandhaus.png",
+      "size": {
+        "w": 341,
+        "h": 640
+      },
+      "palette": [
+        "#f9f6ec",
+        "#e53946",
+        "#3e7cc7",
+        "#8a5a3b",
+        "#f0c566",
+        "#d2d0cb"
+      ],
+      "collision": {
+        "x": 0.006,
+        "y": 0.003,
+        "w": 0.988,
+        "h": 0.994
+      },
+      "source": "pipeline/papercut.py"
+    }
+  ]
+}
