@@ -3936,6 +3936,560 @@
         "h": 0.994
       },
       "source": "pipeline/papercut.py"
+    },
+    {
+      "id": "helfer-wiese-1",
+      "artist": "Claude (Entwurf)",
+      "name": "Tupf",
+      "entwurf": true,
+      "description": "Kätzchen-Gepard, kleiner Verwandter vom Gepardlomat.",
+      "kind": "helfer",
+      "bereich": "helfer",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.82
+      },
+      "file": "zeichnungen/helfer-wiese-1.png",
+      "size": {
+        "w": 640,
+        "h": 549
+      },
+      "palette": [
+        "#f3dbb1",
+        "#f6f0e5",
+        "#edc186",
+        "#9b9084",
+        "#62544c",
+        "#c4733c"
+      ],
+      "collision": {
+        "x": 0.009,
+        "y": 0.011,
+        "w": 0.983,
+        "h": 0.98
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "helfer-wiese-2",
+      "artist": "Claude (Entwurf)",
+      "name": "Kiesel",
+      "entwurf": true,
+      "description": "Runder Mini-Fels mit Kleeblatt, Neffe von Felix Fels.",
+      "kind": "helfer",
+      "bereich": "helfer",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.82
+      },
+      "file": "zeichnungen/helfer-wiese-2.png",
+      "size": {
+        "w": 622,
+        "h": 640
+      },
+      "palette": [
+        "#d8d8d4",
+        "#f1eee8",
+        "#b4bea5",
+        "#746966",
+        "#95938c",
+        "#4f4040"
+      ],
+      "collision": {
+        "x": 0.008,
+        "y": 0.008,
+        "w": 0.984,
+        "h": 0.984
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "helfer-wiese-3",
+      "artist": "Claude (Entwurf)",
+      "name": "Ringel",
+      "entwurf": true,
+      "description": "Hellwacher Regenwurm mit Blume, Kusine vom Gähnwurm.",
+      "kind": "helfer",
+      "bereich": "helfer",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.82
+      },
+      "file": "zeichnungen/helfer-wiese-3.png",
+      "size": {
+        "w": 589,
+        "h": 640
+      },
+      "palette": [
+        "#f6f0e9",
+        "#ecd5be",
+        "#c2aa93",
+        "#f6c993",
+        "#8b7e72",
+        "#5d4a41"
+      ],
+      "collision": {
+        "x": 0.01,
+        "y": 0.009,
+        "w": 0.981,
+        "h": 0.981
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "helfer-vulkan-1",
+      "artist": "Claude (Entwurf)",
+      "name": "Pieks",
+      "entwurf": true,
+      "description": "Baby-Kaktus mit Blume, kleiner Bruder vom Kaktus.",
+      "kind": "helfer",
+      "bereich": "helfer",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.82
+      },
+      "file": "zeichnungen/helfer-vulkan-1.png",
+      "size": {
+        "w": 599,
+        "h": 640
+      },
+      "palette": [
+        "#b7d68c",
+        "#f3f0e7",
+        "#d4dbb6",
+        "#a1a089",
+        "#737562",
+        "#484034"
+      ],
+      "collision": {
+        "x": 0.01,
+        "y": 0.009,
+        "w": 0.98,
+        "h": 0.981
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "helfer-vulkan-2",
+      "artist": "Claude (Entwurf)",
+      "name": "Funki",
+      "entwurf": true,
+      "description": "Glut-Fünkchen, das Kind vom Glut-Spucker.",
+      "kind": "helfer",
+      "bereich": "helfer",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.82
+      },
+      "file": "zeichnungen/helfer-vulkan-2.png",
+      "size": {
+        "w": 640,
+        "h": 635
+      },
+      "palette": [
+        "#f6b976",
+        "#f4efe7",
+        "#f0cfaa",
+        "#f4a443",
+        "#978c84",
+        "#64483a"
+      ],
+      "collision": {
+        "x": 0.009,
+        "y": 0.009,
+        "w": 0.981,
+        "h": 0.981
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "helfer-vulkan-3",
+      "artist": "Claude (Entwurf)",
+      "name": "Lavi",
+      "entwurf": true,
+      "description": "Lava-Kügelchen, die Schwester vom Grummel-Brocken.",
+      "kind": "helfer",
+      "bereich": "helfer",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.82
+      },
+      "file": "zeichnungen/helfer-vulkan-3.png",
+      "size": {
+        "w": 640,
+        "h": 508
+      },
+      "palette": [
+        "#f3efe7",
+        "#eda28a",
+        "#e5c9bd",
+        "#b6ada6",
+        "#857471",
+        "#593d3c"
+      ],
+      "collision": {
+        "x": 0.009,
+        "y": 0.012,
+        "w": 0.983,
+        "h": 0.978
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "helfer-winter-1",
+      "artist": "Claude (Entwurf)",
+      "name": "Flauschi",
+      "entwurf": true,
+      "description": "Junges Stinktier mit Schal, verwandt mit Skunky.",
+      "kind": "helfer",
+      "bereich": "helfer",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.82
+      },
+      "file": "zeichnungen/helfer-winter-1.png",
+      "size": {
+        "w": 640,
+        "h": 581
+      },
+      "palette": [
+        "#c8c6c5",
+        "#f1eee7",
+        "#a8a8a9",
+        "#7e7779",
+        "#4c4447",
+        "#e78d8d"
+      ],
+      "collision": {
+        "x": 0.009,
+        "y": 0.01,
+        "w": 0.981,
+        "h": 0.979
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "helfer-winter-2",
+      "artist": "Claude (Entwurf)",
+      "name": "Flocki",
+      "entwurf": true,
+      "description": "Schneeball mit Bommelmütze, Cousin von Felix Fels.",
+      "kind": "helfer",
+      "bereich": "helfer",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.82
+      },
+      "file": "zeichnungen/helfer-winter-2.png",
+      "size": {
+        "w": 640,
+        "h": 600
+      },
+      "palette": [
+        "#f4f1ea",
+        "#90b8ae",
+        "#cbd9d9",
+        "#7e7675",
+        "#f9dda9",
+        "#4f4748"
+      ],
+      "collision": {
+        "x": 0.009,
+        "y": 0.008,
+        "w": 0.981,
+        "h": 0.982
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "helfer-winter-3",
+      "artist": "Claude (Entwurf)",
+      "name": "Flimmi",
+      "entwurf": true,
+      "description": "Kleiner Fernseher, das Kind vom Glotz-Kasten.",
+      "kind": "helfer",
+      "bereich": "helfer",
+      "anchor": "unten",
+      "rig": {
+        "level": 2,
+        "legLine": 0.82
+      },
+      "file": "zeichnungen/helfer-winter-3.png",
+      "size": {
+        "w": 640,
+        "h": 595
+      },
+      "palette": [
+        "#f5f0e9",
+        "#faecc8",
+        "#d1bcd7",
+        "#a39c9e",
+        "#796c6f",
+        "#514243"
+      ],
+      "collision": {
+        "x": 0.008,
+        "y": 0.008,
+        "w": 0.983,
+        "h": 0.983
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "davi-jeep",
+      "artist": "Claude (Entwurf)",
+      "name": "Drachen-Jeep",
+      "entwurf": true,
+      "description": "Davis Jeep im Drachen-Kleid mit Herz-Werfer.",
+      "kind": "gefaehrte",
+      "anchor": "unten",
+      "rig": {
+        "level": 1,
+        "facesLeft": true
+      },
+      "owner": "davi-figur",
+      "file": "zeichnungen/davi-jeep.png",
+      "size": {
+        "w": 640,
+        "h": 464
+      },
+      "palette": [
+        "#efebe4",
+        "#e89673",
+        "#8e847b",
+        "#bab9b8",
+        "#efbea2",
+        "#5a4d47"
+      ],
+      "collision": {
+        "x": 0.008,
+        "y": 0.011,
+        "w": 0.992,
+        "h": 0.978
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "anna-gefaehrt",
+      "artist": "Claude (Entwurf)",
+      "name": "Einhorn-Kutsche",
+      "entwurf": true,
+      "description": "Annas Gefährt mit Horn und Blasen-Tröte.",
+      "kind": "gefaehrte",
+      "anchor": "unten",
+      "rig": {
+        "level": 1,
+        "facesLeft": true
+      },
+      "owner": "anna-figur",
+      "file": "zeichnungen/anna-gefaehrt.png",
+      "size": {
+        "w": 640,
+        "h": 536
+      },
+      "palette": [
+        "#eac5cc",
+        "#f3ece7",
+        "#887b81",
+        "#b2a7aa",
+        "#544d51",
+        "#b069ea"
+      ],
+      "collision": {
+        "x": 0.003,
+        "y": 0.009,
+        "w": 0.997,
+        "h": 0.981
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "setting-kinder-mond",
+      "artist": "Claude (Entwurf)",
+      "name": "Mond",
+      "entwurf": true,
+      "description": "Schlafender Mond mit Zipfelmütze.",
+      "kind": "kulisse",
+      "bereich": "setting",
+      "anchor": "mitte",
+      "file": "zeichnungen/setting-kinder-mond.png",
+      "size": {
+        "w": 640,
+        "h": 632
+      },
+      "palette": [
+        "#f4e2b1",
+        "#f4f0e4",
+        "#95a9cf",
+        "#c0c7d6",
+        "#928d85",
+        "#595554"
+      ],
+      "collision": {
+        "x": 0.009,
+        "y": 0.009,
+        "w": 0.981,
+        "h": 0.981
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "item-entwurf-herz",
+      "artist": "Claude (Entwurf)",
+      "name": "Herz",
+      "entwurf": true,
+      "description": "Love Mode.",
+      "kind": "power-up",
+      "bereich": "item",
+      "anchor": "mitte",
+      "file": "zeichnungen/item-entwurf-herz.png",
+      "size": {
+        "w": 640,
+        "h": 579
+      },
+      "palette": [
+        "#f58594",
+        "#f5efe9",
+        "#f5a3ac",
+        "#f1c4c5",
+        "#673c41",
+        "#948283"
+      ],
+      "collision": {
+        "x": 0.009,
+        "y": 0.01,
+        "w": 0.981,
+        "h": 0.979
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "item-entwurf-pilz",
+      "artist": "Claude (Entwurf)",
+      "name": "Regenbogen-Pilz",
+      "entwurf": true,
+      "description": "Macht unverwundbar.",
+      "kind": "power-up",
+      "bereich": "item",
+      "anchor": "mitte",
+      "file": "zeichnungen/item-entwurf-pilz.png",
+      "size": {
+        "w": 640,
+        "h": 620
+      },
+      "palette": [
+        "#f4eee4",
+        "#b5c0e5",
+        "#facf97",
+        "#add1a9",
+        "#8d8885",
+        "#5c4e4d"
+      ],
+      "collision": {
+        "x": 0.009,
+        "y": 0.01,
+        "w": 0.981,
+        "h": 0.981
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "item-entwurf-chili",
+      "artist": "Claude (Entwurf)",
+      "name": "Chili",
+      "entwurf": true,
+      "description": "Macht schnell und feurig.",
+      "kind": "power-up",
+      "bereich": "item",
+      "anchor": "mitte",
+      "file": "zeichnungen/item-entwurf-chili.png",
+      "size": {
+        "w": 454,
+        "h": 640
+      },
+      "palette": [
+        "#f2ede4",
+        "#eb796d",
+        "#efaea5",
+        "#a5c596",
+        "#82716b",
+        "#533b32"
+      ],
+      "collision": {
+        "x": 0.013,
+        "y": 0.008,
+        "w": 0.974,
+        "h": 0.983
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "item-entwurf-feder",
+      "artist": "Claude (Entwurf)",
+      "name": "Feder",
+      "entwurf": true,
+      "description": "Lässt alle fliegen.",
+      "kind": "power-up",
+      "bereich": "item",
+      "anchor": "mitte",
+      "file": "zeichnungen/item-entwurf-feder.png",
+      "size": {
+        "w": 551,
+        "h": 640
+      },
+      "palette": [
+        "#d8e7eb",
+        "#f1f1ec",
+        "#a1cde5",
+        "#78797b",
+        "#a7a9aa",
+        "#494a4d"
+      ],
+      "collision": {
+        "x": 0.011,
+        "y": 0.009,
+        "w": 0.978,
+        "h": 0.981
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
+    },
+    {
+      "id": "item-entwurf-bonbon",
+      "artist": "Claude (Entwurf)",
+      "name": "Bonbon",
+      "entwurf": true,
+      "description": "Süßes, das Gegner werfen.",
+      "kind": "power-up",
+      "bereich": "item",
+      "anchor": "mitte",
+      "file": "zeichnungen/item-entwurf-bonbon.png",
+      "size": {
+        "w": 640,
+        "h": 353
+      },
+      "palette": [
+        "#f4ebe5",
+        "#f8bed1",
+        "#f2d995",
+        "#b7b4c9",
+        "#8f8382",
+        "#5d474b"
+      ],
+      "collision": {
+        "x": 0.009,
+        "y": 0.014,
+        "w": 0.983,
+        "h": 0.972
+      },
+      "source": "pipeline/entwuerfe_freunde.py"
     }
   ]
 }
